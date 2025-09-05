@@ -1,0 +1,41 @@
+
+/* Overflow - kontent elementni ichiga sig'may qolgan payti, o'zini qanday tutishini aniqlab beradi */
+
+/* Visible - sig'may qolgan qismi boricha ektanda ko'rinadi */
+
+.box {
+    color: white;
+    border: 5px solid red;
+    width: 100%;
+    height: 200px;
+    
+    /* overflow: visible; */
+    /* overflow: hidden; */
+    /* overflow: scroll; */
+    /* overflow: auto; */
+
+    overflow-x: hidden;
+    overflow-y: scroll;
+}
+
+/* Background */
+
+.box {
+    height: 1000px;
+    background-image: url(./2228675.png);
+    /* background-repeat: repeat; */
+    background-repeat: no-repeat;
+    /* background-repeat: repeat-x; */
+    /* background-repeat: repeat-y; */
+
+    /* background-size: cover; */
+    /* background-size: contain; */
+    /* background-size: 200px 100px; */
+
+    /* Background position - orqa fondagi rasimimiz elementimizni qayerdan boshlanishini belgilab beradi*/
+
+    /* background-position: right top; */
+    background-position: 300px 150px;
+}
+
+

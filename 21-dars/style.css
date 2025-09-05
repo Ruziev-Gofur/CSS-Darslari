@@ -1,0 +1,95 @@
+
+/*
+.box {
+    width: 200px;
+    height: 200px;
+    position: relative;
+    background-color: red;
+    color: white;
+
+            /* animation-name: animation nomi;
+            animation-duration: animation qancha vaxt davomiyligi; */
+    /* animation-name: box-move;
+    animation-duration: 4s; */
+
+            /* animation-delay: biroz kutib animation boshlanishi; */
+    /* animation-delay: 2s; */
+
+         /* animation-iteration-count: infinite; animation qancha takrorlanishi */
+    /* animation-iteration-count: 2;
+}
+
+
+
+@keyframes box-move Animation nomi {
+    /* 0% {
+        left: 0;
+        background-color: red;
+        width: 200px;
+    }
+
+    50% {
+        background-color: yellow;
+        width: 200px;
+        color: black;
+        border-radius: 50%;
+    }
+
+    100% {
+        left: 700px;
+        background-color: green;
+        width: 400px;
+    }
+} */ 
+
+
+/* Animation direction - animation oldinga (forwards), orqaga (backwards) yoki almashinib (alternate) qo'yilishini belgilab beradi */
+
+.box {
+    width: 200px;
+    height: 200px;
+    position: relative;
+    background-color: red;
+    color: white;
+
+    animation-name: box-move;
+    animation-duration: 4s;
+
+    animation-iteration-count: infinite;
+
+    /* oxiridan boshiga xarakatlanishi */
+    /* animation-direction: reverse; */
+
+    /* animation-direction: normal; */
+
+    /* animation-direction: alternate; */
+
+    /* animation-direction: alternate-reverse; */
+
+/* Animation timing function - animatsiyamiz tezligi qanday egri chiziqga ega bo'lishini belgilab beradi */
+
+    /* animation-timing-function: ease-in-out; */
+}
+
+.box:hover {
+    animation-play-state: paused;
+}
+
+/* Shorthand - qisq qilib yozilishi */
+
+/* animation: name duration timing-function delay iteration-count fill-mode direction play-state; */
+
+@keyframes box-move {
+    0% {
+        left: 0;
+        background-color: red;
+        width: 200px;
+    }
+
+    100% {
+        left: 900px;
+        background-color: green;
+        width: 200px;
+        border-radius: 50%;
+    }
+}

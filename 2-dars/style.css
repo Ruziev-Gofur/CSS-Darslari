@@ -1,0 +1,54 @@
+/* p {
+    color: red;
+} */
+
+/* 
+p --> selector (tanlovchi)
+color --> property (xossa)
+red --> value (qiymat)
+*/
+
+/* 
+Selector 
+1) Element
+2) Class
+3) ID
+4) Attribute - <p disabled> Hello world</p>
+5) Universal - hamma elementga bir vaxtda  style berish uchun ishlatiladi
+*/
+
+
+
+/* Cascading (Kaskadlanish) - bir HTML elementga bir necha CSS qoidalar ko'rsatilishi va ulardan biringing elementlariga amal qilishi*/
+
+/* #hello1 {
+    color: red;
+}
+
+.hello {
+    font-family: sans-serif;
+    font-size: 30px;
+    color: yellow;
+}
+
+h1 {
+    font-size: 60px;
+    color: green;
+} */
+
+
+/* Spacificity (O'ziga xoslik) --> 
+
+(inline style) > ID(#) > Class(.) va Attribute([]) > Tag(<>) 
+
+*/
+
+/* Inheritance (Meros olish) */
+
+/* nav {
+    color: red;
+}
+
+p{
+    color: blue;
+} */

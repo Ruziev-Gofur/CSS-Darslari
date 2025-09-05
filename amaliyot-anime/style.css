@@ -1,0 +1,39 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #000;
+  }
+  
+  .box {
+    width: 150px;
+    height: 150px;
+    background-color: #3498db;
+    transition: transform 0.5s ease, background-color 0.5s ease;
+    animation: pulse 2s infinite;
+  }
+  
+  /* Hover paytida animatsiya */
+  .box:hover {
+    transform: scale(1.2) rotate(10deg);
+    background-color: #e74c3c;
+  }
+  
+  /* Media query: agar ekran eni 768px dan kichik bo‘lsa */
+  @media (max-width: 768px) {
+    .box {
+      width: 300px;
+      height: 300px;
+      background-color: #2ecc71;
+    }
+  }
+  
+  /* Animation kaliti */
+  @keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+  }
+  

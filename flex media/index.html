@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            background-color: blanchedalmond;
+        }
+        h1 {
+            text-align: center;
+        }
+
+        .qator {
+            display: flex;  /*qtorlarni yonmachasiga joylashtiradi*/
+            flex-wrap: wrap;    /*keyingi ustunlar pastga tushishi uchun*/
+            padding: 0 4px;
+        }
+
+        .ustun {
+            flex: 0 0 25%;
+            max-width: 25%;
+            margin-top: 8px;
+            padding: 0 4px; /*rasimlar orasidai masofa*/
+        }
+
+        .ustun img {
+            width: 100%;
+        }
+
+        @media (max-width: 800px){
+            .ustun {
+                max-width: 50%;
+                flex: 0 0 50%;
+            }
+        }
+
+        @media (max-width: 600px){
+            .ustun {
+                max-width: 100%;
+                flex: 0 0 100%;
+            }
+        }
+
+    </style>
+</head>
+<body>
+    
+    <h1>Yoqimli ishtaha</h1>
+    <div class="qator">
+        <div class="ustun">
+            <img src="./food/1.jpg" alt="">
+            <img src="./food/2.jpg" alt="">
+            <img src="./food/3.jpg" alt="">
+            <img src="./food/4.jpg" alt="">
+            <img src="./food/5.jpg" alt="">
+            <img src="./food/6.jpg" alt="">
+        </div>
+        <div class="ustun">
+            <img src="./food/7.jpg" alt="">
+            <img src="./food/8.jpg" alt="">
+            <img src="./food/9.jpg" alt="">
+            <img src="./food/10.jpg" alt="">
+            <img src="./food/11.jpg" alt="">
+            <img src="./food/12.jpg" alt="">
+        </div>
+        <div class="ustun">
+            <img src="./food/1.jpg" alt="">
+            <img src="./food/2.jpg" alt="">
+            <img src="./food/3.jpg" alt="">
+            <img src="./food/4.jpg" alt="">
+            <img src="./food/5.jpg" alt="">
+            <img src="./food/6.jpg" alt="">
+        </div>
+        <div class="ustun">
+            <img src="./food/7.jpg" alt="">
+            <img src="./food/8.jpg" alt="">
+            <img src="./food/9.jpg" alt="">
+            <img src="./food/10.jpg" alt="">
+            <img src="./food/11.jpg" alt="">
+            <img src="./food/12.jpg" alt="">
+        </div>
+    </div>
+
+</body>
+</html>

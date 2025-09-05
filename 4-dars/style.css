@@ -1,0 +1,27 @@
+/* Multiple classes (Bir nechta "class"lar) */
+/* .text-green {
+    color: green;
+}
+
+.text-red {
+    color: red;
+}
+
+.text-bold {
+    font-weight: bold;
+}
+
+.text-italic {
+    font-style: italic;
+} */
+
+
+/* !important - eng katta ustuvorlik*/
+
+h1 {
+    color: red !important;
+}
+
+.hello {
+    color: green;
+}

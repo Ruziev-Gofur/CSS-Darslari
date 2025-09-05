@@ -1,0 +1,16 @@
+/* Padding - elementning content qismidan border (chegara) qismigacha bo'lgan masofa */
+.box1 {
+    padding: 30px;
+}
+
+/* Border - elementning chegarasi */
+.box2 {
+    border-width: 30px;
+    border-style: solid;
+    border-color: green;
+}
+
+/* Margin - element va uning atrofidagi elementlar orasidagi masofa */
+.box3 {
+    margin: 30px;
+}

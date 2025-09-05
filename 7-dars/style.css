@@ -1,0 +1,57 @@
+/* Max-height, Min-height
+Max-width, Min-width */
+
+.box {
+    /* max-width: 10px; */
+    min-width: 10px;
+    overflow: auto;
+}
+
+/* 
+Block element - ota ona (parent) elementini to'liq kengligiga yoyiladi va har doim yangi qatordan boshlanadi. <div>, <h1>, <h2>, ..., <ul>, <li> va yana bir qator teglar
+
+Inline element - faqat o'zini kontenti uchun yetarli bo'ladigan kenglikka ega bo'ladi av yangi qatordan boshlanmaydi. <span>, <a> ...
+*/
+
+/* 
+    display: block;
+    display: inline;
+    display: inline-block;
+*/
+
+/* text-align - element ichidagi matnning garizantal joylashuvini belgilab beradi*/
+/* .box{
+    text-align: end;
+    text-align: center;
+} */
+
+
+.container {
+    border: 1px solid black;
+    padding: 10px;
+}
+
+.container span {
+    display: inline-block;
+    /* vertical-align: top; */
+    /* vertical-align: bottom; */
+    /* vertical-align: middle; */
+}
+
+.box-1 {
+    width: 100px;
+    height: 100px;
+    background-color: green;
+}
+
+.box-2 {
+    width: 100px;
+    height: 150px;
+    background-color: red;
+}
+
+.box-3 {
+    width: 100px;
+    height: 50px;
+    background-color: yellow;
+}

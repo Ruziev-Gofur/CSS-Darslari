@@ -1,0 +1,32 @@
+
+.form-control {
+    display: block;
+    position: relative;
+    padding-left: 36px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    font-size: 24px;
+}
+
+.form-control input {
+    position: absolute;
+    opacity: 0;cursor: pointer;
+}
+
+.custom-radio {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 24px;
+    width: 24px;
+    background-color: #a1a0a0;
+    border-radius: 50%;
+}
+
+.form-control:hover input ~ .custom-radio {
+    background-color: #ccc;
+}
+
+.form-control:checked input ~ .custom-radio {
+    background-color: #2D846E;
+}

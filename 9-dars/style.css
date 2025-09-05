@@ -1,0 +1,52 @@
+/* Absolute - element o'zining eng yaqin joylashtirilgan (positioned) ajdod (ancestor) elementiga nisbatan joylashadi. Joylashtirilgan degani, position xossasi static qiymatga ega bo'lgan elementga aytiladi  */
+
+/* .relative-box { */
+    /* position: static; */
+    /* position: relative;
+    width: 200px;
+    height: 200px;
+    border: 2px solid red;
+} */
+
+/* .absolute-box {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    width: 50px;
+    height: 100px;
+    border: 5px solid blue;
+} */
+
+/* Sticky - element "scroll"ning qayerda joylashganiga qarab joylashadi. Bu qiymat Relative va fixed qiymatlarini o'zida saqlaydi va "scroll"ni qayerda joylashganiga qarab shu ikki qiymatdan birini o'ziga oladi */
+
+/* .sticky-box {
+    position: sticky;
+    top: 10px;
+    width: 200px;
+    height: 200px;
+    border: 5px solid red;
+}
+
+.high-box {
+    height: 10000px;
+    border: 5px solid green;
+} */
+
+/* Z-index - ustma-ust tushib qolgan elementlarni ketma-ketligini aniqlab beradi. 
+Kattaroq "z-index"ga ega bo'lgan element kichikrog'iga qaraganda oldinda joylashadi. 
+Z-index har doim joylashtirilgan (positioned) elementlarga amal qiladi.*/
+
+.box-1 {
+    position: relative;
+    height: 200px;
+    background-color: red;
+    z-index: 2;
+}
+
+.box-2{
+    position: relative;
+    top: -150px;
+    height: 100px;
+    background-color: blue;
+    z-index: 3;
+}

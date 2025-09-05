@@ -1,0 +1,62 @@
+/* Filter */
+
+img {
+    width: 700px;
+    height: 500px;
+
+    /* blur(5px) - rasimni xilalshtiradi */
+    /* filter: blur(5px); */
+
+    /* brightness(0.7) - rasimni yorqinligini belgilaydi */
+    /* filter: brightness(0.7); */
+
+    /* contrast(0.5) - rasimni konstrastini belgilaydi */
+    /* filter: contrast(0.5); */
+
+    /* grayscale(0.7) - rasimni kul rangga o'tkazadi */
+    /* filter: grayscale(0.7); */
+
+    /* hue-rotate(180deg) - rasimni rang aylanishini belgilab beradi */
+    /* filter: hue-rotate(180deg); */
+
+    /* invert(100%) - rasimni invertligini belgilaydi*/
+    /* filter: invert(100%); */
+
+    /* opacity(50%) - rasimni ko'rinish darajasini belgilab beradi */
+    /* filter: opacity(50%); */
+
+    /*saturate(100%) - to'yinganligini (saturatsiyasini) oshirish yoki kamaytirishni belgilaydi */
+    /* filter: saturate(100%); */
+
+    /* sepia(50%) - rasimga eski effect qo'shadi */
+    /* filter: sepia(100%); */
+}
+
+    /* Forma strukturasi */
+
+input {
+    width: 100%;
+    padding: 20px;
+    border: 7px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+    margin-top: 5px;
+    margin-bottom: 20px;   
+}
+
+.container {
+    padding: 100px;
+}
+
+button {
+    background-color: green;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: brown;
+}

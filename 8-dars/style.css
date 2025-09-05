@@ -1,0 +1,85 @@
+/* Text decoration */
+/* .hello-1 { */
+    /* text-decoration: underline; */
+    /* text-decoration: line-through; */
+/* } */
+
+a {
+    text-decoration: none;
+}
+
+/* Psedo classes - elementni holatlarini aniqlash uchun ishlatiladi */
+
+/* selector-nomi:pseudo-class-nomi{
+    css-xossasi: qiymati
+} */
+
+.hello-1:hover {
+    background-color: green;
+    color: wheat;
+}
+
+/* Active - elementni ustiga sichqoncha bosib turilgan holat */
+
+h2:active {
+    background-color: red;
+    color: white;
+}
+
+/* Grouping rules - bir necha selektorlarni guruhlab, ularga bir css qoidasini berish */
+/* 
+.heading-1{
+    background-color: red;
+    color: white;
+}
+.heading-2{
+    background-color: red;
+    color: white;
+} */
+
+.heading-1, .heading-2{
+    background-color: red;
+    color: white;
+}
+
+/* Positioning (Joylashish) */
+
+/* HTMLda har bir elementning 4ta xossasi bor: top, botton, left, right. Ular elementning qanday joylashganini aniqlab beradi. */
+/* Block element */
+.box {
+    background-color: red;
+    height: 200px;
+    margin-top: 10px;
+
+/* Relative (nispiy, nisbatan) - element o'zining hozirgi (normal) joylashuviga nisbatan joylashadi*/
+    /* position: relative; */
+    background-color: blue;
+    top: 50px;
+    left: 40px;
+    height: 100px;
+
+/* Fixed - element "VIEWPORT"ga nisbatan joylashadi. bu degani, u har doim o'zini joyida qoladi va scroll paytida joyini o'zgartirmaydi */
+    /* position: fixed; */
+    /* position: absolute; */
+    position: sticky;
+    top: 30px;
+    left: 100px;
+    right: 50px;
+}
+
+/* inline element */
+.link {
+    background-color: blue;
+}
+
+
+.fixed-box {
+    position: fixed;
+    top: 0px;
+    right: 0;
+    background-color: blue;
+    height: 100px;
+    width: 100%;
+    /* background: url('./345362_d0482ba107.jpeg'); */
+}
+

@@ -1,0 +1,86 @@
+/* Media queries - kontentimizni malum bir shartlariga ko'ra moshlashtirish */
+
+/* Umumiy ko'rinishi */
+/* @maedia not|only media-turi and (ifodalar) {
+        CSS kodlar
+    }*/
+
+    /* Media turlari */
+    /* 
+    all - hamma media device (qurilmalar uchun)
+    screen - kompyuter ekranlari, planshetlar, mobile qurilmalar va h.k
+    print - printerlar uchun
+    */
+
+/* Mobile first */
+    /* min-width - bu qoida ekranning kengligi ko'rsatilgan qiymatga teng yoki katta bo'lgan holatdagina ishlaydi */
+
+    /* .box {
+        width: 500px;
+        height: 400px;
+        background-color: red;
+    }
+
+    @media only screen and (min-width: 600px){
+        .box {
+            background-color: green;
+        }
+    } */
+
+    /* Bir nechta media so'rovlar */
+
+    /* .box {
+        width: 500px;
+        height: 400px;
+        background-color: red;
+    } */
+
+    /* 600px dan boshlab */
+    /* @media only screen and (min-width: 600px){
+        .box {
+            background-color: green;
+        }
+    } */
+
+    /* 900px dan boshlab */
+    /* @media only screen and (min-width: 900px){
+        .box {
+            background-color: blue;
+        }
+    } */
+
+/* Desktop first */
+    /* max-width - bu qoida ekranning kengligi ko'rsatilgan qiymatga teng yoki kichik bo'lgan holatdagina ishlaydi. min-width ning aksi hisoblanadi */
+
+    /* .box {
+        width: 500px;
+        height: 400px;
+        background-color: red;
+    }
+
+    @media only screen and (max-width: 600px){
+        .box {
+            background-color: green;
+        }
+    } */
+
+    /* Bir nechta media so'rovlar */
+    .box {
+        width: 500px;
+        height: 400px;
+        background-color: red;
+    }
+
+    /* 900px dan boshlab */
+    @media only screen and (max-width: 900px){
+        .box {
+            clip-path: circle(200px at 200px 200px);
+        }
+    }
+
+    /* 600px dan boshlab */
+    @media only screen and (max-width: 600px){
+        .box {
+            clip-path: rect(20px 150px 200px 20px round 10%);
+        }
+    }

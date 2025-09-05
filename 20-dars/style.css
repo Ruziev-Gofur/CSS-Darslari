@@ -1,0 +1,84 @@
+/* 2D Transform  */
+
+/* rotate() - elementimizni soat strelkasi yoki unga teskari bo'lgan yo'nalishda burish. */
+
+/* Umumiy ko'rinishi
+
+    selector-nomi {
+        transform: rotate(daraja)
+    }
+*/
+
+/* img {
+    width: 300px;
+    height: 300px;
+    background-color: red;
+    /* transform: rotate(40deg); */
+    /* transform: rotate(-40deg);
+} */
+
+/* Transform origin */
+/* 
+.parent-box {
+    margin-top: 100px;
+    margin-left: 400px;
+    border: 5px solid green;
+    width: 400px;
+    height: 400px;
+}
+
+.box {
+    height: 400px;
+    width: 400px;
+    background-color: red;
+    transform: rotate(45deg); */
+    /* transform-origin: top; */
+    /* transform-origin: top left;
+} */
+
+/* Transform translate */
+/* .box {
+    width: 500px;
+    height: 500px;
+    background-color: red; */
+    /* transform: translate(20px, 40px); */
+    /* transform: translate(-20px, -40px); */
+
+    /* Scale */
+    /* transform: scale(0.2,0.5); */
+    /* transform: scale(1,2); */
+
+    /* Skew */
+    /* transform: skew(-20deg, -30deg);
+} */
+
+/* 3D Transform  */
+/* Umumiy ko'rinishi
+selector nomi {
+    transform: rotate3d(x-qiymat, y-qiymat, z-qiymat, daraja)
+}*/
+
+body {
+    cursor: url("./imge1.jpg"), auto;
+}
+
+.parent-box {
+    width: 300px;
+    height: 300px;
+    border: 5px solid blue;
+    align-content: center;
+}                                                       
+
+.box {
+    width: 100%;
+    height: 100%;
+    background-color: red;
+
+    align-content: center;
+
+    /* transform: rotate3d(1, 2, -1, 30deg); */
+
+    /* Perspective - element foydalanuvchidan qanday uzoqlikda turganini belgilab beradi */
+
+    transform: perspective(100px) rotate3d(1, 2, -1, 30deg);
+}

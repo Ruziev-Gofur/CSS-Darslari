@@ -1,0 +1,123 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: rgb(118, 98, 82);
+    background: url('../13-dars/imge1.jpg') no-repeat;
+}
+
+.img{
+    width: 100%;
+    height: 700px;
+    background-image: url(./cofee.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.coffe{
+    font-size: 10px;
+    padding: 2em;
+    margin-top: 5em;
+    margin-left: 35%;
+    width: 50em;
+    height: 65em;
+    background-color: rgb(188, 150, 92);
+    border-radius: 1.5em;
+}
+
+.mini-desert{
+    text-align: center;
+}
+
+.mini-desert h3{
+    display: inline-block;
+}
+
+.mini-desert img{
+    display: inline-block;
+    width: 20px;
+}
+
+h1{
+    text-align: center;
+}
+
+#p{
+    text-align: center;
+}
+
+.mini-cofe{
+    text-align: center; 
+}
+
+.mini-cofe h3{
+    display: inline-block;
+}
+
+.mini-cofe img{
+    display: inline-block;
+    width: 20px;
+}
+
+.menu{
+    text-align: left;
+}
+
+.m1{
+    display: inline-block;
+    width: 600px;
+}
+
+.m1 p{
+    display: inline-block;
+}
+
+.m1 h4{
+    margin-left: 370px;
+    display: inline-block;
+}
+
+#h1{
+    margin-left: 338px;
+    display: inline-block;
+}
+
+#h2{
+    margin-left: 366px;
+    display: inline-block;
+}
+
+#h3{
+    margin-left: 405px;
+}
+
+#h4{
+    margin-left: 419px;
+}
+
+#h5{
+    margin-left: 425px;
+}
+
+#h6{
+    margin-left: 390px;
+}
+
+#h7{
+    margin-left: 368px;
+}
+
+#h8{
+    margin-left: 397px;
+}
+
+#a{
+    color: black;
+    margin-left: 200px;
+}
+
+h5{
+    margin-left: 200px;
+}

@@ -1,0 +1,57 @@
+/* Shorthands - CSS xossalaringing qiymatlariniqisqrtirilgan ko'rinishda yozish */
+
+/* Bordder */
+/* .box {
+    border-width: 5px;
+    border-style: solid;
+    border-color: blue;
+}
+
+.box {
+    border: 5px solid blue;
+} */
+
+/* .box {
+    border-top: 5px solid blue;
+    border-right: 7px solid green;
+    border-bottom: 9px solid yellow;
+    border-left: 11px solid red;
+} */
+
+/* Margin / Padding */
+
+/* .box {
+    background-color: burlywood; */
+    /* margin: 20px; */
+
+    /* margin-top: 10px;
+    margin-right: 20px;
+    margin-bottom: 30px;
+    margin-left: 40px; */
+
+    /* margin: 10px 20px; */
+
+    /* margin: 10px 20px 30px; */
+
+    /* margin: 10px 20px 30px 40px; */
+
+/* } */
+
+/* 
+HEIGHT - balandlik
+WIDTH - kenglik
+
+*/
+/* html {
+    height: 100%;
+}
+body {
+    height: 100%;
+} */
+.box {
+    background-color: red;
+    /* height: 100%; */
+}
+
+
+

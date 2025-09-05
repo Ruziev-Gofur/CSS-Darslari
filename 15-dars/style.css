@@ -1,0 +1,78 @@
+/* em - o'lchov birligi bo'lib, elementning font-size xossasiga asoslanib hisoblanadi.
+Agar elementning font-size xossasi bo'lmasa, u ota-ona (parent) elementining font-size qiymati, unda ham bo'lmasakeyingi ajdodning font-size qiymatiga asoslanadi */
+
+.box {
+    height: 600px;
+    width: 600px;
+    border: 1px solid red;
+    font-size: 20px;
+    border-radius: 0.5em; /* 0.5em * 20px = 10px*/
+    padding: 5em; /* 5*20px = 100px */
+}
+
+/* .parent-box {
+    font-size: 30px;
+}
+
+.box {
+    height: 600px;
+    width: 600px;
+    border: 1px solid red;
+    border-radius: 0.5em; /* 0.5em * 30px = 15px*/
+    /* padding: 5em; 5* 30px = 150px */
+/* } */ 
+
+
+/* O'zida xam parentda xam font-size bo'lmasa */
+
+/* .box {
+    height: 600px;
+    width: 600px;
+    border: 1px solid red;
+    border-radius: 0.5em; /* 0.5em * ?? = ??*/
+    /* padding: 5em; 5* ?? = ?? */
+/* } */ 
+
+/* Elementimiz nested (ichma - ich) joylashgan holatda */
+
+/* .parent-box {
+    font-size: 30px;
+}
+
+.cild-box {
+    font-size: 2em;
+}
+
+.box {
+    height: 600px;
+    width: 600px;
+    border: 1px solid red;
+    border-radius: 0.5em; /* 0.5em * 60px = 30px */
+    /* padding: 5em; 5 * 60px = 300px */
+/* } */
+
+/* .container { */
+    /* font-size: 20px; */
+    /* padding: 10px; */
+    /* padding: 0.5em; */
+    /* border: 1px solid red; */
+/* } */
+
+/* .container h2 { */
+    /* font-size: 30px; */
+    /* font-size: 1.5pm; */
+    /* margin-bottom: 4px; */
+    /* margin-bottom: 0.2em;
+} */
+
+/* .container h6 { */
+    /* font-size: 18px;
+    margin-top: 4px; */
+    /* font-size: 0.9em;
+    margin-top: 0.2em;
+} */
+
+/* .container p { */
+    /* font-size: 16px; */
+    /* font-size: 0.8em;
+} */

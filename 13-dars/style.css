@@ -1,0 +1,57 @@
+body {
+    font-family: Arial, sans-serif;
+    background: url('./imge1.jpg') no-repeat;
+    background-size: cover;
+    text-align: center;
+    background-color: black;
+}
+
+.menu {
+    background-color: #d2a679;
+    width: 600px;
+    height: 650px;
+    margin: 100px auto;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+h1 {
+    font-size: 2.5em;
+    font-weight: bold;
+}
+
+.est{
+    font-style: italic;
+}
+
+hr {
+    border: 1px solid brown;
+    width: 80%;
+}
+
+h2 {
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+h2 img {
+    width: 25px;
+    vertical-align: middle;
+}
+
+.menu-items {
+    list-style: none;
+    padding: 0;
+}
+
+.menu-items li {
+    display: flex;
+    justify-content: space-between;
+    font-size: 20px;
+    padding: 5px 20px;
+}
+
+a {
+    color: #463729;
+}
